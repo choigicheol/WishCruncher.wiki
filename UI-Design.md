@@ -1,18 +1,18 @@
 ## 로그인 페이지
-![로그인](https://user-images.githubusercontent.com/85779437/142757908-f5966642-710a-437b-81bd-0a9c30cac4f2.jpg)
+![로그인](https://user-images.githubusercontent.com/82765407/142766176-8a9cd7fb-5c2c-489e-a69a-36eda0e97008.png)
 ## 회원가입 페이지
-![회원가입](https://user-images.githubusercontent.com/85779437/142757920-3aa744e2-081b-4cda-b1d2-302894b093a5.jpg)
+![회원가입](https://user-images.githubusercontent.com/82765407/142766189-8d1a375a-9b9e-4540-bd47-123f28e49950.png)
 ## 메인 페이지
-![메인페이지-4](https://user-images.githubusercontent.com/85779437/142757918-187ca6a7-2e70-400c-b1b1-cf3bf16129df.jpg)
+![메인페이지-4](https://user-images.githubusercontent.com/82765407/142766198-ace02fc9-edfd-46d9-a26d-cad7a0f4f6d8.png)
 ## 메인 페이지 - 위시 리스트 작성
-![메인페이지-1](https://user-images.githubusercontent.com/85779437/142757914-120222cd-3977-4d7c-94c6-f63caa153908.jpg)
+![메인페이지-1](https://user-images.githubusercontent.com/82765407/142766202-7dd42d31-411b-45f2-8fd6-45cec2cf404d.png)
 ## 메인 페이지 - 알아보기 결과
-![메인페이지-2](https://user-images.githubusercontent.com/85779437/142757916-f1f50a38-f9d8-403a-ac0d-bc211ea7a952.jpg)
+![메인페이지-2](https://user-images.githubusercontent.com/82765407/142766208-688a0abe-af13-4fa2-a127-d1a829b90b81.png)
 ## 메인 페이지 - 알아보기 결과 더보기
-![메인페이지-3](https://user-images.githubusercontent.com/85779437/142757917-1d989ca5-c918-43a0-a022-b1f653eaecc3.jpg)
+![메인페이지-3](https://user-images.githubusercontent.com/82765407/142766217-3f254e37-7ef5-45e7-829f-8fcb6ddde5b1.png)
 ## 마이 페이지 
-![마이페이지-6](https://user-images.githubusercontent.com/85779437/142758023-a0ec44b8-d6d9-4579-8c7f-c418057de142.jpg)
+![마이페이지-6](https://user-images.githubusercontent.com/82765407/142766229-65e40d0d-9dd8-42d3-a4f3-510892f82a6b.png)
 ## 마이 페이지 - 이뤄낸 위시
-![마이페이지-7](https://user-images.githubusercontent.com/85779437/142758027-d963acf6-89f3-4149-b5bc-6998f07fa012.jpg)
+![마이페이지-7](https://user-images.githubusercontent.com/82765407/142766238-f011a33b-00e0-42cc-bb24-a17b8dc989f1.png)
 ## 마이 페이지 - 버린 위시
-![마이페이지-8](https://user-images.githubusercontent.com/85779437/142758028-70f265f9-d1e3-4690-abdd-1cf7a28067a8.jpg)
+![마이페이지-8](https://user-images.githubusercontent.com/82765407/142766262-4bc6ae81-c0b9-47dd-a758-15dda4af9e65.png)
